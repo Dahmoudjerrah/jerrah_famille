@@ -3,8 +3,8 @@ import "./globals.css";
 import { AuthProvider } from "../components/AuthProvider";
 
 export const metadata: Metadata = {
-  title: "صندوق التكافل",
-  description: "نظام إدارة صندوق التكافل والتضامن",
+  title: " اهل جراح",
+  description: "اهل جراح",
 };
 
 export default function RootLayout({
